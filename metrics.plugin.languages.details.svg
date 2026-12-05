@@ -24,7 +24,7 @@
                     <rect mask="url(#languages-bar)" x="0" y="0" width="180.2776554749207" height="8" fill="#ff3e00"/>
                     <rect mask="url(#languages-bar)" x="180.2776554749207" y="0" width="145.06041921704525" height="8" fill="#3178c6"/>
                     <rect mask="url(#languages-bar)" x="325.33807469196597" y="0" width="81.83527021428665" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="407.1733449062526" y="0" width="52.82665509374741" height="8" fill="#6e4a7e"/>
+                    <rect mask="url(#languages-bar)" x="407.1733449062526" y="0" width="52.82665509374741" height="8" fill="#8847B9"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -69,7 +69,7 @@
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#6e4a7e" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#8847B9" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
                                 Elixir
                             </div>
