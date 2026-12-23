@@ -16,16 +16,16 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 61.8mb of code in 4482 edited files across 1485 commits</small>
+                <small>estimation from 61.8mb of code in 4500 edited files across 1488 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="242.25898893431102" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="242.25898893431102" y="0" width="88.8361638544833" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="331.09515278879434" y="0" width="78.5523582230482" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="409.64751101184254" y="0" width="50.352488988157454" height="8" fill="#ff3e00"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="241.62368642541776" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="241.62368642541776" y="0" width="88.6031989683279" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="330.22688539374565" y="0" width="79.55267051238096" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="409.7795559061266" y="0" width="50.22044409387338" height="8" fill="#ff3e00"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -49,8 +49,8 @@
                                 Python
                             </div>
                             <small>
-                                <div>32.5k lines</div>
-                                <div>1.02 MB</div>
+                                <div>32.9k lines</div>
+                                <div>1.04 MB</div>
                             </small>
                         </div>
                     </section>
